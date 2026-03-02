@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For My Chhoti Bachhi 💗</title>
+
+<style>
+
+body{
+margin:0;
+background: linear-gradient(135deg,#000,#1a0000);
+color:white;
+font-family: Arial, sans-serif;
+text-align:center;
+overflow-x:hidden;
+}
+
+/* Hearts Background */
+.heart-bg{
+position:fixed;
+width:100%;
+height:100vh;
+pointer-events:none;
+z-index:-1;
+}
+
+.heart-bg span{
+position:absolute;
+bottom:-50px;
+animation: floatHearts 8s linear infinite;
+}
+
+@keyframes floatHearts{
+0%{transform:translateY(0) rotate(0);opacity:1;}
+100%{transform:translateY(-110vh) rotate(360deg);opacity:0;}
+}
+
+/* Quiz Card */
+.card{
+background: rgba(255,255,255,0.05);
+backdrop-filter: blur(15px);
+padding:40px;
+border-radius:25px;
+width:90%;
+max-width:600px;
+margin:120px auto;
+}
+
+input{
+width:90%;
+padding:12px;
+margin:8px;
+border-radius:10px;
+border:none;
+outline:none;
+}
+
+button{
+padding:12px 25px;
+margin-top:15px;
+border:none;
+border-radius:20px;
+background: linear-gradient(45deg,#ff0000,#ff4d4d);
+color:white;
+cursor:pointer;
+}
+
+#mainContent{
+display:none;
+padding:40px;
+animation: fadeIn 2s ease;
+}
+
+h1{
+color:#ff2d55;
+animation: glow 3s infinite alternate;
+}
+
+.message{
+font-size:18px;
+line-height:1.8;
+}
+
+/* Photo Frame */
+.photo-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:25px;
+margin-top:60px;
+}
+
+.photo-grid img{
+width:100%;
+height:220px;
+object-fit:cover;
+border-radius:20px;
+animation: floatCard 6s ease-in-out infinite;
+}
+
+@keyframes fadeIn{
+from{opacity:0;transform:scale(.95);}
+to{opacity:1;transform:scale(1);}
+}
+
+@keyframes glow{
+from{text-shadow:0 0 10px red;}
+to{text-shadow:0 0 25px red;}
+}
+
+@keyframes floatCard{
+0%{transform:translateY(0);}
+50%{transform:translateY(-20px);}
+100%{transform:translateY(0);}
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="heart-bg" id="heartBg"></div>
+
+<!-- QUIZ -->
+<div class="card" id="quizBox">
+
+<h2>💗 Best Friend Surprise Quiz 💗</h2>
+
+<p>1) What is your favorite vibe color?</p>
+<input id="q1">
+
+<p>2) Your favorite street food?</p>
+<input id="q2">
+
+<p>3) What do you like more?</p>
+<input id="q3">
+
+<p>4) What do you like more from me?</p>
+<input id="q4">
+
+<p>5) What do you like doing with friends?</p>
+<input id="q5">
+
+<p>6) What do I always tell you to do?</p>
+<input id="q6">
+
+<p>7) Your best friend vibe is?</p>
+<input id="q7">
+
+<p>8) What do you like more?</p>
+<input id="q8">
+
+<p>9) Type something positive ❤️</p>
+<input id="q9">
+
+<p>10) Password (hint: birthday)</p>
+<input type="password" id="q10">
+
+<button onclick="checkQuiz()">Unlock Message ❤️</button>
+
+</div>
+
+<!-- MESSAGE -->
+<div id="mainContent">
+
+<h1>Happy birthday to my<br>chhoti bachhi 💗🎀</h1>
+
+<div class="message">
+
+Happy birthday to my
+chhoti bachhi 💗🎀
+
+Wishing you a very very happiest birthday Meri chhoti bachhi. I know ki tu thot durst hai mere se abhi per merko ye distance thodi na rok sakta hai wish karne se, rok sakta hai kya??? Bilkul nhi. Kuch bhi hojaye per mai tho karunga wish or baat bhi
+
+Aaj ka din tere liye special hai or mai chahta hu ki tu aaj ke din bhi khush reh or smile karti reh jaisa tu har din karti hai or sad tho bilkul nhi hone ka pta haina?? Or mera hug tha Raha hu ye bolke ki you should always smile you look cute and
+
+Gorgeous when you smile tho hamesha smile karte rehna or jo bhi dukh, dard, burden, guilty, regret jo bhi woh merko btana kuch chupana mat mere se khud ander hi ander mai guttna merko btana mai help krunga smjhi na?? Tu achi nhi lagti sad
+
+Tho tu hamesha smile karte rehna or mujhe se share karna or aaram se karna kyuki mai un logo jaisa nhi hu jo judge karte kisiko and you that well haina?? Well kya tu tho mujhe A to Z jhanti hai haina, haina kya ofcourse haa hi hai jhanti hi hai tho
+
+Tu kabhi ander hi ander mat dard leke rehna mai huna sath mai, karunga help always. Or tu wapas kab aayegi 😭😭. I miss you yaar 😭💗 wapas aaja merko tereko surprise dena hai jo mene rakha hua hai mere pass hi
+
+Or tujhe derna hai, or tujhe ye lena hai rakhna hai apne feel free, aaram se bolna sath mai woh paresani dur karenge waise tu akeli khaafi hai per you know kabhi kabhi strong log bhi tak jate hai tu bhi tak jati hai tho mai always
+
+</div>
+
+<!-- 4 PHOTO FRAME -->
+<div class="photo-grid">
+
+<img src="https://raw.githubusercontent.com/regionalace6-jpg/birthday-/main/IMG_20260228_003124.jpg">
+<img src="https://raw.githubusercontent.com/regionalace6-jpg/birthday-/main/IMG-20260228-WA0012.jpg">
+<img src="https://raw.githubusercontent.com/regionalace6-jpg/birthday-/main/IMG-20260228-WA0006.jpg">
+<img src="https://raw.githubusercontent.com/regionalace6-jpg/birthday-/main/IMG-20260228-WA0003.jpg">
+
+</div>
+
+</div>
+
+<script>
+
+/* Hearts */
+const heartBg=document.getElementById("heartBg");
+
+for(let i=0;i<60;i++){
+const span=document.createElement("span");
+span.innerHTML="💗";
+span.style.left=Math.random()*100+"%";
+span.style.animationDelay=Math.random()*8+"s";
+span.style.fontSize=(10+Math.random()*25)+"px";
+heartBg.appendChild(span);
+}
+
+/* Quiz */
+function checkQuiz(){
+
+let password=document.getElementById("q10").value.toLowerCase();
+let valid=["birthday","29042010","29-04-2010","2904","2010"];
+
+let filled=true;
+
+for(let i=1;i<=9;i++){
+if(document.getElementById("q"+i).value.trim()===""){
+filled=false;
+}
+}
+
+if(filled && valid.some(k=>password.includes(k))){
+document.getElementById("quizBox").style.display="none";
+document.getElementById("mainContent").style.display="block";
+}else{
+alert("😭 Fill everything + password hint!");
+}
+
+}
+
+</script>
+
+</body>
+</html>
