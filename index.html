@@ -6,17 +6,15 @@
 <title>For My Chhoti Bachhi 💗</title>
 
 <style>
-
 body{
 margin:0;
-background: linear-gradient(135deg,#000,#1a0000);
+background: linear-gradient(135deg,#000,#2b0000,#000);
 color:white;
 font-family: Arial, sans-serif;
 text-align:center;
 overflow-x:hidden;
 }
 
-/* Hearts Background */
 .heart-bg{
 position:fixed;
 width:100%;
@@ -36,7 +34,6 @@ animation: floatHearts 8s linear infinite;
 100%{transform:translateY(-110vh) rotate(360deg);opacity:0;}
 }
 
-/* Quiz Card */
 .card{
 background: rgba(255,255,255,0.05);
 backdrop-filter: blur(15px);
@@ -45,6 +42,7 @@ border-radius:25px;
 width:90%;
 max-width:600px;
 margin:120px auto;
+box-shadow:0 0 30px rgba(255,0,0,0.2);
 }
 
 input{
@@ -64,6 +62,11 @@ border-radius:20px;
 background: linear-gradient(45deg,#ff0000,#ff4d4d);
 color:white;
 cursor:pointer;
+transition:.3s;
+}
+
+button:hover{
+transform:scale(1.1);
 }
 
 #mainContent{
@@ -80,22 +83,60 @@ animation: glow 3s infinite alternate;
 .message{
 font-size:18px;
 line-height:1.8;
+max-width:900px;
+margin:auto;
+white-space:pre-line;
 }
 
-/* Photo Frame */
 .photo-grid{
 display:grid;
-grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
 gap:25px;
-margin-top:60px;
+margin-top:70px;
+padding:20px;
 }
 
 .photo-grid img{
 width:100%;
-height:220px;
+height:250px;
 object-fit:cover;
 border-radius:20px;
+box-shadow:0 10px 40px rgba(255,0,0,0.4);
+transition:.5s;
 animation: floatCard 6s ease-in-out infinite;
+}
+
+.photo-grid img:hover{
+transform:scale(1.1);
+box-shadow:0 20px 60px rgba(255,0,0,0.8);
+}
+
+.video-section{
+margin-top:100px;
+}
+
+.video-section h2{
+color:#ff4d6d;
+margin-bottom:30px;
+}
+
+.video-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:30px;
+padding:20px;
+}
+
+.video-grid video{
+width:100%;
+border-radius:20px;
+box-shadow:0 15px 50px rgba(255,0,0,0.4);
+transition:.4s;
+}
+
+.video-grid video:hover{
+transform:scale(1.05);
+box-shadow:0 20px 70px rgba(255,0,0,0.8);
 }
 
 @keyframes fadeIn{
@@ -105,7 +146,7 @@ to{opacity:1;transform:scale(1);}
 
 @keyframes glow{
 from{text-shadow:0 0 10px red;}
-to{text-shadow:0 0 25px red;}
+to{text-shadow:0 0 30px red;}
 }
 
 @keyframes floatCard{
@@ -113,7 +154,6 @@ to{text-shadow:0 0 25px red;}
 50%{transform:translateY(-20px);}
 100%{transform:translateY(0);}
 }
-
 </style>
 </head>
 
@@ -121,9 +161,7 @@ to{text-shadow:0 0 25px red;}
 
 <div class="heart-bg" id="heartBg"></div>
 
-<!-- QUIZ -->
 <div class="card" id="quizBox">
-
 <h2>💗 Best Friend Surprise Quiz 💗</h2>
 
 <p>1) What is your favorite vibe color?</p>
@@ -157,16 +195,13 @@ to{text-shadow:0 0 25px red;}
 <input type="password" id="q10">
 
 <button onclick="checkQuiz()">Unlock Message ❤️</button>
-
 </div>
 
-<!-- MESSAGE -->
 <div id="mainContent">
 
 <h1>Happy birthday to my<br>chhoti bachhi 💗🎀</h1>
 
 <div class="message">
-
 Happy birthday to my
 chhoti bachhi 💗🎀
 
@@ -178,46 +213,57 @@ Gorgeous when you smile tho hamesha smile karte rehna or jo bhi dukh, dard, burd
 
 Tho tu hamesha smile karte rehna or mujhe se share karna or aaram se karna kyuki mai un logo jaisa nhi hu jo judge karte kisiko and you that well haina?? Well kya tu tho mujhe A to Z jhanti hai haina, haina kya ofcourse haa hi hai jhanti hi hai tho
 
-Tu kabhi ander hi ander mat dard leke rehna mai huna sath mai, karunga help always. Or tu wapas kab aayegi 😭😭. I miss you yaar 😭💗 wapas aaja merko tereko surprise dena hai jo mene rakha hua hai mere pass hi
+Tu kabhi ander hi ander mat dard leke rehna mai huna sath mai, karunga help always. Or tu wapas kab aayegi 😭😭. Aise tho mai kabhi hota nhi per I miss you yaar 😭💗 wapas aaja merko tereko surprise dena hai jo mene rakha hua hai mere pass hi
 
 Or tujhe derna hai, or tujhe ye lena hai rakhna hai apne feel free, aaram se bolna sath mai woh paresani dur karenge waise tu akeli khaafi hai per you know kabhi kabhi strong log bhi tak jate hai tu bhi tak jati hai tho mai always
-
 </div>
 
-<!-- 4 PHOTO FRAME -->
 <div class="photo-grid">
+<img src="https://raw.githubusercontent.com/regionalace6-jpg/birthday/main/Snapchat-1069836781.jpg">
+<img src="https://raw.githubusercontent.com/regionalace6-jpg/birthday/main/Snapchat-118670006.jpg">
+<img src="https://raw.githubusercontent.com/regionalace6-jpg/birthday/main/Snapchat-1207340417.jpg">
+<img src="https://raw.githubusercontent.com/regionalace6-jpg/birthday/main/Snapchat-140811622.jpg">
+<img src="https://raw.githubusercontent.com/regionalace6-jpg/birthday/main/Snapchat-1464582361.jpg">
+<img src="https://raw.githubusercontent.com/regionalace6-jpg/birthday/main/Snapchat-32600142.jpg">
+<img src="https://raw.githubusercontent.com/regionalace6-jpg/birthday/main/Snapchat-645143429.jpg">
+</div>
 
-<img src="https://raw.githubusercontent.com/regionalace6-jpg/birthday-/main/IMG_20260228_003124.jpg">
-<img src="https://raw.githubusercontent.com/regionalace6-jpg/birthday-/main/IMG-20260228-WA0012.jpg">
-<img src="https://raw.githubusercontent.com/regionalace6-jpg/birthday-/main/IMG-20260228-WA0006.jpg">
-<img src="https://raw.githubusercontent.com/regionalace6-jpg/birthday-/main/IMG-20260228-WA0003.jpg">
+<div class="video-section">
+<h2>Our Beautiful Memories 🎥💗</h2>
 
+<div class="video-grid">
+<video controls>
+<source src="https://raw.githubusercontent.com/regionalace6-jpg/birthday/main/Snapchat-387248954.mp4" type="video/mp4">
+</video>
+
+<video controls>
+<source src="https://raw.githubusercontent.com/regionalace6-jpg/birthday/main/Snapchat-476610795.mp4" type="video/mp4">
+</video>
+
+<video controls>
+<source src="https://raw.githubusercontent.com/regionalace6-jpg/birthday/main/Snapchat-592416350.mp4" type="video/mp4">
+</video>
+</div>
 </div>
 
 </div>
 
 <script>
-
-/* Hearts */
 const heartBg=document.getElementById("heartBg");
-
-for(let i=0;i<60;i++){
+for(let i=0;i<70;i++){
 const span=document.createElement("span");
 span.innerHTML="💗";
 span.style.left=Math.random()*100+"%";
 span.style.animationDelay=Math.random()*8+"s";
-span.style.fontSize=(10+Math.random()*25)+"px";
+span.style.fontSize=(10+Math.random()*30)+"px";
 heartBg.appendChild(span);
 }
 
-/* Quiz */
 function checkQuiz(){
-
 let password=document.getElementById("q10").value.toLowerCase();
 let valid=["birthday","29042010","29-04-2010","2904","2010"];
 
 let filled=true;
-
 for(let i=1;i<=9;i++){
 if(document.getElementById("q"+i).value.trim()===""){
 filled=false;
@@ -227,12 +273,11 @@ filled=false;
 if(filled && valid.some(k=>password.includes(k))){
 document.getElementById("quizBox").style.display="none";
 document.getElementById("mainContent").style.display="block";
+window.scrollTo(0,0);
 }else{
-alert("😭 Fill everything + password hint!");
+alert("😭 Fill everything + correct password!");
 }
-
 }
-
 </script>
 
 </body>
